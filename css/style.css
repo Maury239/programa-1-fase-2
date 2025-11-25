@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: white;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    min-height: 100vh;
+}
+
+.barra-lateral {
+    background: white;
+    padding: 20px 0;
+    border-right: 1px solid #eee;
+}
+.barra-lateral .logo {
+    width: 50px;
+    height: 50px;
+    background: #e9e9e9;
+    border-radius: 10px;
+    margin: auto;
+}
+.barra-lateral .menu {
+    list-style: none;
+    margin-top: 40px;
+}
+.barra-lateral .menu li {
+    text-align: center;
+    padding: 18px 0;
+}
+.barra-lateral .menu i {
+    font-size: 24px;
+    color: #777;
+}
+
+.grid-principal {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    padding: 30px 40px;
+    gap: 30px;
+}
+
+.columna-izquierda {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cuadro-busqueda {
+    position: relative;
+}
+.cuadro-busqueda input {
+    padding: 10px 35px 10px 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+.cuadro-busqueda i {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    color: #aaa;
+}
+
+.iconos-usuario {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.foto-usuario {
+    width: 42px;
+    height: 42px;
+    background: #ccc;
+    border-radius: 50%;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.tarjeta {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+.tarjeta i {
+    font-size: 30px;
+}
+.tarjeta p { 
+    color: #777; margin-top: 10px; 
+}
+
+.saldo-historial {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.grafico {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    height: 160px;
+    align-items: flex-end;
+}
+.grafico .barra {
+    width: 25px;
+    background: #222;
+    border-radius: 5px;
+}
+.item-historial {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 50px 1fr auto auto;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.columna-derecha {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.tarjeta-credito {
+    width: 400px;  
+    height: 250px;  
+    overflow: hidden; 
+    position: relative;
+    border-radius: 15px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+}
+
+.tarjeta-credito img {
+    width: 100%;   
+    height: 100%; 
+    object-fit: cover; 
+    object-position: center; 
+}
+
+.seccion-derecha h3 {
+    margin-bottom: 15px;
+}
+.item-ra {
+    display: flex;
+    justify-content: space-between;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    align-items: center;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+.item-ra i {
+    font-size: 22px;
+}
